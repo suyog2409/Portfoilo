@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Architect Portfolio | Premium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">ARCHI<span>X</span></div>
+
+  <nav id="nav">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#projects" onclick="closeMenu()">Projects</a>
+    <a href="#services" onclick="closeMenu()">Services</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </nav>
+
+  <!-- THREE DOT / HAMBURGER -->
+  <div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content fade-up">
+    <h1>Luxury Architecture<br>Modern Living</h1>
+    <p>Architecture • Interior • Structural Design</p>
+    <a href="#projects" class="btn">Explore Work</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about fade-up">
+  <h2>About Architect</h2>
+  <p>
+    I am a professional Architect and Designer specializing in residential,
+    commercial, and interior architecture. My work blends modern aesthetics,
+    functional planning, and structural efficiency.
+  </p>
+  <p>
+    From concept to execution, I focus on delivering timeless, high-quality
+    architectural solutions tailored to client needs.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="fade-up">Featured Projects</h2>
+
+  <div class="gallery fade-up">
+    <div class="card" style="background-image:url('https://images.unsplash.com/photo-1505691938895-1758d7feb511');">
+      <span>Luxury Villa</span>
+    </div>
+    <div class="card" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c');">
+      <span>Commercial Office</span>
+    </div>
+    <div class="card" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');">
+      <span>Interior Design</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services fade-up">
+  <h2>Services</h2>
+  <div class="service-grid">
+    <div>Architectural Planning</div>
+    <div>Interior Design</div>
+    <div>3D Visualization</div>
+    <div>Structural Consultancy</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact fade-up">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message" required></textarea>
+    <button type="submit">Send Inquiry</button>
+  </form>
+</section>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/919999999999" class="whatsapp">💬</a>
+
+<footer>
+  © 2026 ARCHIX | Premium Architect Portfolio
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
